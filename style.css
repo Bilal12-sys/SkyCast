@@ -16,8 +16,8 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    width: 100%;
-    padding: 20px;
+    height: 100vh;
+    
 
 }
 
@@ -33,7 +33,7 @@ body {
     padding: 0 15px;
     margin-bottom: 20px;
     border: 1.6px solid #ffffff53;
-    animation: fadeIn 1s ease-in-out;
+    animation: fadeIn 1.5s ease-in-out;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
 }
 
@@ -63,10 +63,10 @@ body {
 }
 
 .main .search button:hover {
-    background: #111;
-    color: #ffffff7f;
+    background: #000;
+    color: #ffffffc4;
     border: none;
-    transition: 0.4s;
+    transition: 0.6s;
     transform: scale(1.1);
 }
 
@@ -211,14 +211,13 @@ body {
 @media (max-width: 480px) {
     .main .search {
         height: 48px;
-        width: 95%;
+        width: 85%;
     }
     .main .search input {
         font-size: 16px;
     }
-    .weather-info {
-        padding: 20px 15px;
-        width: 95%;
+    .weather-info { 
+        width: 65vw;
     }
     .main-temp h1 {
         font-size: 48px;
